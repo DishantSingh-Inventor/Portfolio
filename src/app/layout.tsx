@@ -83,6 +83,9 @@ export const metadata: Metadata = {
     shortcut: "/favicon.svg",
     apple: "/favicon.svg",
   },
+  verification: {
+    google: "p_ZYsygeOepIWr9zfl1Q6hpc8S6YQv4gIuAOTawQXWU",
+  },
 };
 
 const personSchema = {
