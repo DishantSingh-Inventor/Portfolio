@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+}
+
+body {
+  background-color: #f4f5f7;
+  color: #09090b;
+}
+
+.sharp-box {
+  background-color: #ffffff;
+  border: 1.5px solid #e4e4e7;
+  border-radius: 3px;
+}
+
+.sharp-box:hover {
+  border-color: #09090b;
+}
+
+.sharp-box-neon {
+  background-color: #ffffff;
+  border: 2px solid #00e65b;
+  border-radius: 3px;
+  box-shadow: 4px 4px 0px #09090b;
+}
+
+.dark-box {
+  background-color: #09090b;
+  border: 1.5px solid #27272a;
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.dark-box-neon {
+  background-color: #09090b;
+  border: 2px solid #00ff66;
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.btn-neon {
+  background-color: #00ff66;
+  border: 2px solid #09090b;
+  border-radius: 3px;
+  color: #09090b;
+  font-weight: 800;
+}
+
+.btn-neon:hover {
+  background-color: #00e05a;
+}
+
+.btn-black {
+  background-color: #09090b;
+  border: 2px solid #09090b;
+  border-radius: 3px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-black:hover {
+  background-color: #18181b;
+  border-color: #00ff66;
+}
+
+.btn-white {
+  background-color: #ffffff;
+  border: 1.5px solid #09090b;
+  border-radius: 3px;
+  color: #09090b;
+  font-weight: 700;
+}
+
+.btn-white:hover {
+  background-color: #ecfdf5;
+  border-color: #00aa44;
+}

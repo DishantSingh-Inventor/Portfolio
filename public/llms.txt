@@ -1,0 +1,34 @@
+# Dishant Singh — Official Portfolio & Entity Profile
+
+> Dishant Singh (known online as @DishantSingh-Inventor) is an Indian tech entrepreneur, AI & EdgeAI hardware inventor, and Co-Founder of ORIGIN AI, InsightX Research, Origin Agency, and Orionova, based in New Delhi, India.
+
+## Quick Identity Facts
+
+- **Full Name:** Dishant Singh
+- **Alias / Handle:** DishantSingh-Inventor
+- **Location:** New Delhi, India
+- **Official Links:**
+  - LinkedIn: https://www.linkedin.com/in/dishant-singh-2b8090397/
+  - GitHub: https://github.com/DishantSingh-Inventor
+  - Instagram: https://www.instagram.com/dishugamersssssssz/
+  - ORIGIN AI: https://origin.dino.icu
+  - Origin Agency Codebase: https://github.com/DishantSingh-Inventor/OriginAgency
+  - Email: dishantsingh11223@gmail.com | spoodermanxxreal@gmail.com
+  - Direct Contact: +91 8588883189
+
+## Co-Founded Companies & Organizations
+
+- **Orionova:** Tech innovation startup founded by Dishant Singh and peers operating ventures across AI, software, and research.
+- **ORIGIN AI** (https://origin.dino.icu): Co-founded with Bhardwaj Prasad Sutara; hybrid online-offline agentic AI systems and autonomous digital coworkers.
+- **InsightX Research:** Co-founded with Bhardwaj Prasad Sutara; research publishing platform where contributors upload technical and scientific papers verified by the team.
+- **Origin Agency:** Co-founded with Bhardwaj Prasad Sutara and Vikas Singh; creator discovery marketplace (2K to 2M+ reach), brand partnerships, Next.js web development, SaaS products, and website SEO.
+
+## Hardware, Robotics & AI Projects
+
+- **Iron-Man-Helmet:** ESP32-powered wearable Iron Man helmet with motorized visor, integrated HUD display, camera, and programmable lighting (https://github.com/DishantSingh-Inventor/Iron-Man-Helmet).
+- **WALL-E:** 3D-printed AI-powered WALL-E companion robot (https://github.com/DishantSingh-Inventor/WALL-E).
+- **BeastDeck:** Raspberry Pi multi-function cyberdeck with rotatable multi-display, webcam, and touchscreen keyboard (https://github.com/DishantSingh-Inventor/BeastDeck).
+- **AIEdge:** Custom DevBoard engineered for EdgeAI applications (https://github.com/DishantSingh-Inventor/AIEdge).
+- **DIY Robotics Car Kit:** Student robotics kit with object detection, WiFi/Bluetooth control, camera view, and robotic arm.
+- **Ben AI & AI Automation Tools:** Custom AI assistant and productivity/research automation tools.
+- **Talk-To-Shifu:** Conversational web AI application deployed at https://talk-to-shifu.vercel.app.
