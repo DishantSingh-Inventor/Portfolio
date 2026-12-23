@@ -21,6 +21,9 @@ const SITE_URL =
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: `${SITE_URL}/`,
+  },
   title: "Dishant Singh — Co-Founder of ORIGIN AI, InsightX Research & Origin Agency",
   description:
     "Official portfolio of Dishant Singh (@DishantSingh-Inventor), Indian tech entrepreneur, AI & robotics hardware inventor, and Co-Founder of ORIGIN AI, InsightX Research, Origin Agency, and Orionova in New Delhi, India.",
