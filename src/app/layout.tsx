@@ -89,7 +89,7 @@ export const metadata: Metadata = {
     apple: "/favicon.svg",
   },
   verification: {
-    google: "p_ZYsygeOepIWr9zfl1Q6hpc8S6YQv4gIuAOTawQXWU",
+    google: "zp1XLpa8xqvnhU_-h9KA6MC7qXZpQnwv8DgsJUoqkqc",
   },
 };
 
