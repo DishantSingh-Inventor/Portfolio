@@ -13,7 +13,13 @@ import {
   CheckCircle2,
   ArrowUpRight,
 } from "lucide-react";
-import { VENTURES, PROJECTS, SKILLS, FAQS } from "@/data/portfolio";
+import {
+  VENTURES,
+  PROJECTS,
+  SKILLS,
+  FAQS,
+  OFFICIAL_PROFILES,
+} from "@/data/portfolio";
 
 export default function PortfolioHome() {
   return (
@@ -100,6 +106,13 @@ export default function PortfolioHome() {
 
                 <p className="mt-2 text-sm sm:text-base font-extrabold text-[#15803D]">
                   Co-Founder — ORIGIN AI, InsightX Research, Origin Agency &amp; Orionova
+                </p>
+
+                <p className="mt-2.5 text-xs sm:text-sm text-zinc-700 leading-relaxed max-w-2xl">
+                  Official portfolio of <strong>Dishant Singh</strong> — Indian tech
+                  entrepreneur, AI &amp; EdgeAI robotics inventor, and full-stack builder
+                  in New Delhi, India. Co-founder of ORIGIN AI and InsightX Research with
+                  Bhardwaj Prasad Sutara, and Origin Agency with Vikas Singh.
                 </p>
 
                 <div className="mt-2.5 flex flex-wrap items-center gap-4 text-xs font-semibold text-zinc-600">
@@ -203,7 +216,7 @@ export default function PortfolioHome() {
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://github.com/DishantSingh-Inventor/OriginAgency"
+                href="https://theorigin-agency.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 text-center border border-[#00FF66] text-[#00FF66] hover:bg-zinc-900 py-2 px-3 text-xs font-bold rounded-[2px] inline-flex items-center justify-center gap-1 transition"
@@ -237,6 +250,28 @@ export default function PortfolioHome() {
               with <strong>Vikas Singh</strong> we run <strong>Origin Agency</strong>—bridging
               autonomous AI workflows, real-world hardware engineering, and the creator economy.
             </p>
+          </div>
+
+          <div className="mt-5 pt-4 border-t border-zinc-200">
+            <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#15803D] mb-2.5">
+              Verified Official Profiles &amp; Domains
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {OFFICIAL_PROFILES.map((profile) => (
+                <a
+                  key={profile.url}
+                  href={profile.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-2 border border-zinc-200 bg-[#FAFAFA] hover:border-[#09090B] px-3 py-2 text-xs rounded-[2px] transition"
+                >
+                  <span className="truncate">
+                    <span className="font-bold text-[#09090B]">{profile.label}</span>
+                  </span>
+                  <ArrowUpRight className="h-3.5 w-3.5 text-[#15803D] shrink-0" />
+                </a>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -285,7 +320,7 @@ export default function PortfolioHome() {
                   </p>
                 </div>
 
-                <div className="mt-5 pt-3 border-t border-zinc-200">
+                <div className="mt-5 pt-3 border-t border-zinc-200 flex flex-wrap gap-2">
                   <a
                     href={venture.url}
                     target="_blank"
@@ -295,6 +330,17 @@ export default function PortfolioHome() {
                     <span>Visit {venture.name}</span>
                     <ExternalLink className="h-3.5 w-3.5 text-[#00FF66]" />
                   </a>
+                  {venture.repoUrl && (
+                    <a
+                      href={venture.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-white px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+                    >
+                      <span>GitHub Repo</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  )}
                 </div>
               </div>
             ))}
@@ -408,7 +454,7 @@ export default function PortfolioHome() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {FAQS.map((item, idx) => (
               <div
                 key={idx}
@@ -522,7 +568,10 @@ export default function PortfolioHome() {
             </a>
           </div>
 
-          <p className="text-zinc-500">&copy; 2026 Dishant Singh. All rights reserved.</p>
+          <p className="text-zinc-500">
+            &copy; 2026 Dishant Singh &bull; Updated{" "}
+            <time dateTime="2026-12-23">Dec 23, 2026</time>
+          </p>
         </div>
       </footer>
     </div>

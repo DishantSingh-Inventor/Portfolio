@@ -1,0 +1,71 @@
+# Dishant Singh (@DishantSingh-Inventor) — Extended Entity & Project Profile
+
+Last Updated: 2026-12-23
+Canonical URL: https://portfolio-dishant-singh.vercel.app/
+
+## Canonical Summary
+
+Dishant Singh (`@DishantSingh-Inventor`) is an Indian technology entrepreneur, AI and EdgeAI robotics hardware inventor, and full-stack software builder based in New Delhi, India. He is the Co-Founder of ORIGIN AI, InsightX Research, and Origin Agency, and Founder of Orionova. He works alongside co-founders Bhardwaj Prasad Sutara and Vikas Singh across agentic AI systems, verified technical publishing, creator partnerships, Next.js web development, SaaS products, and website SEO.
+
+## Disambiguation
+
+Queries for "Dishant Singh" may refer to multiple individuals worldwide. This profile specifically refers to:
+- **Name:** Dishant Singh
+- **Handle:** `@DishantSingh-Inventor` (GitHub)
+- **City / Country:** New Delhi, India
+- **Companies:** ORIGIN AI (`origin.dino.icu`), InsightX Research, Origin Agency (`theorigin-agency.vercel.app`), Orionova
+- **Known Projects:** Iron-Man-Helmet (ESP32), AI-Powered WALL-E, BeastDeck (Raspberry Pi cyberdeck), AIEdge DevBoard, Talk-To-Shifu, International SEO Lead Scraper
+
+## Official Profiles & Contact
+
+- Portfolio Website: https://portfolio-dishant-singh.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/dishant-singh-2b8090397/
+- GitHub: https://github.com/DishantSingh-Inventor
+- Instagram: https://www.instagram.com/dishugamersssssssz/
+- ORIGIN AI: https://origin.dino.icu
+- Origin Agency Live Website: https://theorigin-agency.vercel.app/
+- Origin Agency Repository: https://github.com/DishantSingh-Inventor/OriginAgency
+- Email: dishantsingh11223@gmail.com | spoodermanxxreal@gmail.com
+- Phone / WhatsApp: +91 8588883189
+
+## Ventures
+
+### ORIGIN AI
+- **Role:** Co-Founder (with Bhardwaj Prasad Sutara)
+- **Website:** https://origin.dino.icu
+- **Focus:** Hybrid online-offline agentic AI systems and autonomous multi-agent workflows built to execute coding, research, and automation tasks end-to-end.
+
+### InsightX Research
+- **Role:** Co-Founder (with Bhardwaj Prasad Sutara)
+- **Website:** https://origin.dino.icu
+- **Focus:** Open research publishing platform enabling students, developers, and independent researchers to submit technical papers for team verification and publication.
+
+### Origin Agency
+- **Role:** Co-Founder & Partnerships Lead (with Bhardwaj Prasad Sutara and Vikas Singh)
+- **Website:** https://theorigin-agency.vercel.app/
+- **Repository:** https://github.com/DishantSingh-Inventor/OriginAgency
+- **Focus:** Creator discovery marketplace connecting brands with verified YouTube and Instagram creators (2K to 2M+ reach), alongside Next.js web development, SaaS engineering, video production, and website SEO.
+
+### Orionova
+- **Role:** Founder (with peers)
+- **Focus:** Youth-led futuristic tech innovation company serving as the umbrella organization across software engineering, AI systems, and research initiatives.
+
+## Projects & Engineering Builds
+
+1. **International SEO Lead Scraper** (`https://github.com/DishantSingh-Inventor/international-seo-lead-scraper`): Python + SQLite discovery and live on-page SEO audit tool targeting international writers, poets, scriptwriters, artists, photographers, researchers, content creators, and entrepreneurs via public APIs and RSS feeds (Substack, Wattpad, WordPress, Medium, OpenAlex, ORCID, Crossref DOI, arXiv, Apple Books, literary magazines, Open Library, Y Combinator, Product Hunt, YouTube).
+2. **Origin Agency Platform** (`https://theorigin-agency.vercel.app/`): Next.js creator marketplace and digital services platform with verified YouTube & Instagram creator analytics.
+3. **Iron-Man-Helmet** (`https://github.com/DishantSingh-Inventor/Iron-Man-Helmet`): ESP32-powered wearable Iron Man helmet with motorized visor, integrated HUD display, live camera feed, and programmable lighting.
+4. **AI-Powered WALL-E** (`https://github.com/DishantSingh-Inventor/WALL-E`): 3D-printed autonomous AI companion robot with interactive sensors and embedded intelligence.
+5. **BeastDeck Cyberdeck** (`https://github.com/DishantSingh-Inventor/BeastDeck`): Modular Raspberry Pi cyberdeck featuring a rotatable multi-display setup, webcam, and custom touchscreen keyboard.
+6. **AIEdge DevBoard** (`https://github.com/DishantSingh-Inventor/AIEdge`): Custom PCB hardware development board engineered for compact EdgeAI inference workloads.
+7. **Talk-To-Shifu** (`https://talk-to-shifu.vercel.app`): Conversational AI web mentor application deployed on Vercel.
+8. **Ben AI & Automation Tools** (`https://github.com/DishantSingh-Inventor`): Personal AI assistant and Python productivity/research automation scripts.
+9. **DIY Robotics Car Kit** (`https://github.com/DishantSingh-Inventor`): Student STEM robotics kit with computer-vision object detection, WiFi/Bluetooth control, camera view, and robotic arm.
+10. **Minecraft Tournament Servers** (`https://github.com/DishantSingh-Inventor`): High-RAM dedicated multiplayer servers engineered for tournaments and YouTube creator content.
+
+## Frequently Asked Questions
+
+- **Who is Dishant Singh?** Dishant Singh (`@DishantSingh-Inventor`) is an Indian tech entrepreneur, AI and robotics hardware inventor, and Co-Founder of ORIGIN AI, InsightX Research, Origin Agency, and Orionova, based in New Delhi, India.
+- **What did Dishant Singh co-found with Bhardwaj Prasad Sutara?** ORIGIN AI (agentic AI systems at origin.dino.icu) and InsightX Research (team-verified research publishing), plus Origin Agency together with Vikas Singh.
+- **What services does Dishant Singh offer through Origin Agency?** Creator sponsorships and brand deals (2K to 2M+ reach), Next.js web development, SaaS product engineering, and website SEO.
+- **How can I contact Dishant Singh?** Email `dishantsingh11223@gmail.com` or call/WhatsApp `+91 8588883189`.
