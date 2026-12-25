@@ -119,7 +119,7 @@ const structuredData = {
       description:
         "Official profile page of Dishant Singh (@DishantSingh-Inventor), covering co-founded ventures, AI and robotics hardware builds, open-source software, and verified profiles.",
       inLanguage: "en-IN",
-      dateModified: "2026-12-23",
+      dateModified: "2026-12-25T20:10:00+05:30",
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": PERSON_ID },
       mainEntity: { "@id": PERSON_ID },
