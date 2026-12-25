@@ -179,7 +179,10 @@ export default function PortfolioHome() {
           </div>
 
           {/* Right Dark Terminal / Quick Snapshot Box */}
-          <div className="lg:col-span-4 dark-box-neon p-6 flex flex-col justify-between">
+          <div
+            data-nosnippet
+            className="lg:col-span-4 dark-box-neon p-6 flex flex-col justify-between"
+          >
             <div>
               <div className="flex items-center justify-between border-b border-zinc-800 pb-3">
                 <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[#00FF66]">
@@ -194,7 +197,7 @@ export default function PortfolioHome() {
                   <span className="text-[#00FF66]">ventures:</span> ORIGIN AI, InsightX Research, Origin Agency, Orionova
                 </p>
                 <p>
-                  <span className="text-[#00FF66]">co_founder:</span> Bhardwaj Prasad Sutara
+                  <span className="text-[#00FF66]">team:</span> With Bhardwaj Prasad Sutara &amp; Vikas Singh
                 </p>
                 <p>
                   <span className="text-[#00FF66]">focus:</span> Agentic AI, EdgeAI, Robotics, SaaS, SEO

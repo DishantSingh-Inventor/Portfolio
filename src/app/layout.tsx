@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   category: "Technology",
   title: "Dishant Singh — Co-Founder of ORIGIN AI, InsightX Research & Origin Agency",
   description:
-    "Official portfolio of Dishant Singh (@DishantSingh-Inventor), Indian tech entrepreneur, AI & robotics hardware inventor, and Co-Founder of ORIGIN AI, InsightX Research, Origin Agency, and Orionova in New Delhi, India.",
+    "Official portfolio of Dishant Singh (@DishantSingh-Inventor), AI & robotics hardware inventor in New Delhi, India. Co-Founder of ORIGIN AI & Origin Agency.",
   keywords: [
     "Dishant Singh",
     "Dishant Singh portfolio",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Dishant Singh — Entrepreneur, AI & Robotics Inventor | Co-Founder of ORIGIN AI",
     description:
-      "Official portfolio of Dishant Singh (New Delhi, India). Co-Founder of ORIGIN AI, InsightX Research & Origin Agency alongside Bhardwaj Prasad Sutara.",
+      "Official portfolio of Dishant Singh (@DishantSingh-Inventor) in New Delhi, India — AI & robotics hardware inventor, Co-Founder of ORIGIN AI, InsightX Research & Origin Agency.",
     url: SITE_URL,
     siteName: "Dishant Singh",
     locale: "en_IN",
