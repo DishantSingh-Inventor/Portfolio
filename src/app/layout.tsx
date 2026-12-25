@@ -104,8 +104,8 @@ const structuredData = {
       "@type": "WebSite",
       "@id": WEBSITE_ID,
       url: `${SITE_URL}/`,
-      name: "Dishant Singh — Official Portfolio",
-      alternateName: "DishantSingh-Inventor",
+      name: "Dishant Singh",
+      alternateName: ["Dishant Singh — Official Portfolio", "DishantSingh-Inventor"],
       description:
         "Official website and entity profile of Dishant Singh (@DishantSingh-Inventor), New Delhi-based tech entrepreneur, AI & robotics hardware inventor, and Co-Founder of ORIGIN AI, InsightX Research, Origin Agency, and Orionova.",
       inLanguage: "en-IN",
